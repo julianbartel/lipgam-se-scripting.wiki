@@ -1,0 +1,1 @@
+Welcome to the lipgam-se-scripting wiki!
