@@ -9,4 +9,4 @@ Keys and Values are trimmed.
 Keys and Values can contain any character, athough it is suggested to use only alphanumeric characters ([A-Za-z0-9]) for keys.
 
 # Common Entries
-Section: Assings the block to a section of the station/ship. This is used, to separate the station in (more or less) independent parts.
+`Section` Assings the block to a section of the station/ship. This is used, to separate the station in (more or less) independent parts.
