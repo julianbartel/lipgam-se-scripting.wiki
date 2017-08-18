@@ -1,11 +1,12 @@
-Script Name: LipGam.SE.Scripting.DoorDisplays
+Script Name: =LipGam.SE.Scripting.DoorDisplays=
 
 ** Description
 Controls text and attributes of displays used for showing room information above their entry doors. These are commonly Corner LCD Displays right above the door.
 TODO: Sample screen shot
 
 ** Configuring the display
-| Key | Description |
+The following custom data is evaluated from displays:
+| *Key* | *Description* |
 | IsDoorDisplay | Used to identify relevant displays. Set to =True= to mark a display as door display |
 | Section | The key of the station/ship section to which the room belongs |
 | SubSection | Optional sub name of the room displayed in the second line |
