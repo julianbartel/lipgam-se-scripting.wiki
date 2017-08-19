@@ -13,3 +13,4 @@ Keys and Values can contain any character, athough it is suggested to use only a
 
 # Common Entries
 `Section` Assings the block to a section of the station/ship. This is used, to separate the station in (more or less) independent parts.
+`SupSection` Assings the block to a specific room within the section.
